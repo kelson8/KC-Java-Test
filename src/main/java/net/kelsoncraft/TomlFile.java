@@ -1,20 +1,15 @@
 package net.kelsoncraft;
 
 import com.electronwill.nightconfig.core.file.FileConfig;
-import org.tomlj.Toml;
-import org.tomlj.TomlParseResult;
 
 import java.io.File;
-import java.io.IOException;
-import java.nio.file.Path;
-import java.nio.file.Paths;
-
 import static net.kelsoncraft.Util.print;
 
-// https://github.com/tomlj/tomlj
+
 
 public class TomlFile {
 
+    // https://github.com/tomlj/tomlj
 //    public static String readTomlFile(String tomlFile, String tomlValue) throws IOException {
 //
 //        Path source = Paths.get(tomlFile);
@@ -24,6 +19,13 @@ public class TomlFile {
 //        return result.getString(tomlValue);
 //    }
 
+    /**
+     * Read from toml file with
+     * <a href="https://github.com/TheElectronWill/night-config/wiki/Configurations">Night-Config Toml API</a>
+     * @param tomlFile The toml file to read.
+     * @param tomlValue The value to read from the toml file.
+     * @return The content from the toml file if it exists.
+     */
     public static String readTomlFile(String tomlFile, String tomlValue) {
         try {
             File configFile = new File(tomlFile);
