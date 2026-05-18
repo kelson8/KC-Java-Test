@@ -3,14 +3,13 @@ package net.kelsoncraft;
 import com.electronwill.nightconfig.core.file.FileConfig;
 
 import java.io.File;
-import static net.kelsoncraft.Util.print;
 
-
+import static net.kelsoncraft.Util.consoleLog;
 
 public class TomlFile {
 
     // https://github.com/tomlj/tomlj
-//    public static String readTomlFile(String tomlFile, String tomlValue) throws IOException {
+//    public String readTomlFile(String tomlFile, String tomlValue) throws IOException {
 //
 //        Path source = Paths.get(tomlFile);
 //        TomlParseResult result = Toml.parse(source);
@@ -26,7 +25,7 @@ public class TomlFile {
      * @param tomlKey The key to read from the toml file.
      * @return The content from the toml file if it exists.
      */
-    public static String readTomlFile(String tomlFile, String tomlKey) {
+    public String readTomlFile(String tomlFile, String tomlKey) {
         try {
             File configFile = new File(tomlFile);
             FileConfig config = FileConfig.of(configFile); // Associates the file to the config
@@ -36,7 +35,7 @@ public class TomlFile {
         }
 
         catch (Exception e) {
-            print("Error reading config file: " + e.getMessage());
+            consoleLog("Error reading config file: " + e.getMessage());
             return "Error reading config file: ";
         }
     }
@@ -47,7 +46,7 @@ public class TomlFile {
      * @param tomlKey The key to write a new value to the toml file.
      * @param newValue The new value to write into the key.
      */
-    public static void writeTomlFile(String tomlFile, String tomlKey, String newValue) {
+    public void writeTomlFile(String tomlFile, String tomlKey, String newValue) {
         try {
             File configFile = new File(tomlFile);
             FileConfig config = FileConfig.of(configFile); // Associates the file to the config
@@ -57,7 +56,7 @@ public class TomlFile {
         }
 
         catch (Exception e) {
-            print("Error reading config file: " + e.getMessage());
+            consoleLog("Error reading config file: " + e.getMessage());
         }
     }
 
