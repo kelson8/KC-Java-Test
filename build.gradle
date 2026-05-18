@@ -1,0 +1,27 @@
+plugins {
+    id 'java'
+}
+
+group = 'net.kelsoncraft'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:6.0.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+
+    // https://github.com/tomlj/tomlj
+    implementation 'org.tomlj:tomlj:1.1.1'
+
+    // https://github.com/TheElectronWill/night-config/wiki/Modules-and-dependencies
+    implementation 'com.electronwill.night-config:toml:3.6.0'
+
+}
+
+test {
+    useJUnitPlatform()
+}
