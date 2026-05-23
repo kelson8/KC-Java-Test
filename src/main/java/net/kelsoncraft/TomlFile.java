@@ -4,7 +4,7 @@ import com.electronwill.nightconfig.core.file.FileConfig;
 
 import java.io.File;
 
-import static net.kelsoncraft.Util.consoleLog;
+import static net.kelsoncraft.util.Util.consoleLog;
 
 public class TomlFile {
 

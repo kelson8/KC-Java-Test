@@ -1,4 +1,4 @@
-package net.kelsoncraft;
+package net.kelsoncraft.util;
 
 public class Util {
 
@@ -7,7 +7,7 @@ public class Util {
      * @param text The text to print.
      */
     public static void consoleLog(String text) {
-        System.out.println("[KC-Test]: " + text);
+        System.out.println(Messages.logPrefix + text);
     }
 
     /**

@@ -1,10 +1,10 @@
 package net.kelsoncraft;
 
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
-import net.kelsoncraft.player.test.BrigadierTest;
+import net.kelsoncraft.player.test.NumberTesting;
 //import net.kelsoncraft.player.test.PlayerBackpack;
 
-import static net.kelsoncraft.Util.consoleLog;
+import static net.kelsoncraft.util.Util.consoleLog;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
@@ -13,6 +13,8 @@ public class Main {
 
         TomlFile tomlFile = new TomlFile();
         MapTest mapTest = new MapTest();
+        MiscUtil miscUtil = new MiscUtil();
+        NumberTesting numberTesting = new NumberTesting();
 
         String tomlFileToRead = "test.toml";
         String tomlKey = "test.key";
@@ -27,11 +29,12 @@ public class Main {
 //        playerBackpack.displayBackpackContents(backpackContents);
 
 
-        MiscUtil miscUtil = new MiscUtil();
+
         // Strips this number down to just 2.22
         String numbersResult = " " + miscUtil.truncateNumbers(2.22222234234234);
-        consoleLog(numbersResult);
+//        consoleLog(numbersResult);
 
+        numberTesting.logNumberTesting();
 
 //        BrigadierTest brigadierTest = new  BrigadierTest();
 //        brigadierTest.brigadierTest();

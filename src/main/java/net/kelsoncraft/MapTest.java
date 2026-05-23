@@ -2,7 +2,7 @@ package net.kelsoncraft;
 
 import java.util.HashMap;
 
-import static net.kelsoncraft.Util.consoleLog;
+import static net.kelsoncraft.util.Util.consoleLog;
 
 public class MapTest {
 
